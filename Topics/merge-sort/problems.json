@@ -5,7 +5,7 @@
     "name": "Merge Sort",
     "tagId": "61051"
   },
-  "updatedAt": "2026-12-31T05:56:40.371Z",
+  "updatedAt": "2026-12-31T05:57:09.602Z",
   "problems": [
     {
       "frontendId": "23",
@@ -24,6 +24,26 @@
           "path": "0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
           "sha": "27ebce4e06e2a0aa9d84b9607b5eb05a8c4ad940",
           "lastSyncedAt": "2026-12-31T05:56:40.371Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "493",
+      "title": "Reverse Pairs",
+      "slug": "reverse-pairs",
+      "problemName": "0493-reverse-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-pairs/",
+      "folderPath": "0493-reverse-pairs/",
+      "readmePath": "0493-reverse-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0493-reverse-pairs.java",
+          "path": "0493-reverse-pairs/0493-reverse-pairs.java",
+          "sha": "8c9da42b39af617778864e7129e8e9eaf0dc7767",
+          "lastSyncedAt": "2026-12-31T05:57:09.602Z"
         }
       ]
     }
