@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-31T05:56:28.916Z",
+  "updatedAt": "2026-12-31T05:57:02.190Z",
   "problems": [
+    {
+      "frontendId": "203",
+      "title": "Remove Linked List Elements",
+      "slug": "remove-linked-list-elements",
+      "problemName": "0203-remove-linked-list-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-linked-list-elements/",
+      "folderPath": "0203-remove-linked-list-elements/",
+      "readmePath": "0203-remove-linked-list-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0203-remove-linked-list-elements.java",
+          "path": "0203-remove-linked-list-elements/0203-remove-linked-list-elements.java",
+          "sha": "d441162a96e4d87f9074d2ada7fbe87667bbd710",
+          "lastSyncedAt": "2026-12-31T05:57:02.190Z"
+        }
+      ]
+    },
     {
       "frontendId": "394",
       "title": "Decode String",
