@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-31T06:08:12.490Z",
+  "updatedAt": "2026-12-31T06:08:35.619Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "0041-first-missing-positive/0041-first-missing-positive.cpp",
           "sha": "cf7ef6adc2232b8fee2a2186e72e696b08532d74",
           "lastSyncedAt": "2026-12-31T06:01:27.275Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "0049-group-anagrams/",
+      "readmePath": "0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0049-group-anagrams.java",
+          "path": "0049-group-anagrams/0049-group-anagrams.java",
+          "sha": "34866011415f5bad3339379aad36ba64dff95e5f",
+          "lastSyncedAt": "2026-12-31T06:08:35.619Z"
         }
       ]
     },
