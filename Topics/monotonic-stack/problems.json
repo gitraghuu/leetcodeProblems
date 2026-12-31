@@ -5,8 +5,28 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-31T06:07:02.053Z",
+  "updatedAt": "2026-12-31T10:34:40.486Z",
   "problems": [
+    {
+      "frontendId": "402",
+      "title": "Remove K Digits",
+      "slug": "remove-k-digits",
+      "problemName": "0402-remove-k-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-k-digits/",
+      "folderPath": "Medium/0402-remove-k-digits/",
+      "readmePath": "Medium/0402-remove-k-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0402-remove-k-digits.java",
+          "path": "Medium/0402-remove-k-digits/0402-remove-k-digits.java",
+          "sha": "140b2b962ae5599d758d6361661b14999f4695bb",
+          "lastSyncedAt": "2026-12-31T10:34:40.486Z"
+        }
+      ]
+    },
     {
       "frontendId": "496",
       "title": "Next Greater Element I",
