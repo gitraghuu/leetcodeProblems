@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T06:00:09.209Z",
+  "updatedAt": "2026-12-31T06:00:21.501Z",
   "problems": [
     {
       "frontendId": "11",
@@ -224,6 +224,26 @@
           "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.cpp",
           "sha": "9a200a44a57fd13602290e9a7e799fae615e92ff",
           "lastSyncedAt": "2026-12-31T05:58:37.812Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1004",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "problemName": "1004-max-consecutive-ones-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+      "folderPath": "1004-max-consecutive-ones-iii/",
+      "readmePath": "1004-max-consecutive-ones-iii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1004-max-consecutive-ones-iii.cpp",
+          "path": "1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.cpp",
+          "sha": "f73fdb07e01be054399920386647ac2fe521381f",
+          "lastSyncedAt": "2026-12-31T06:00:21.501Z"
         }
       ]
     },
