@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-31T06:03:47.882Z",
+  "updatedAt": "2026-12-31T06:03:57.685Z",
   "problems": [
     {
       "frontendId": "33",
@@ -84,6 +84,26 @@
           "path": "0493-reverse-pairs/0493-reverse-pairs.java",
           "sha": "8c9da42b39af617778864e7129e8e9eaf0dc7767",
           "lastSyncedAt": "2026-12-31T05:57:09.602Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "0704-binary-search/",
+      "readmePath": "0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0704-binary-search.java",
+          "path": "0704-binary-search/0704-binary-search.java",
+          "sha": "9ba355c78163245a2d16d89c663097d6379b33cd",
+          "lastSyncedAt": "2026-12-31T06:03:57.685Z"
         }
       ]
     },
