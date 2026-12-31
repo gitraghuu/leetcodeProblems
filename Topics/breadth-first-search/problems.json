@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-31T05:59:32.464Z",
+  "updatedAt": "2026-12-31T06:01:55.633Z",
   "problems": [
     {
       "frontendId": "104",
@@ -44,6 +44,26 @@
           "path": "0226-invert-binary-tree/0226-invert-binary-tree.java",
           "sha": "1df0c50b6b0851a7c8272d18956051e112889c0c",
           "lastSyncedAt": "2026-12-31T05:59:03.408Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2458",
+      "title": "Height of Binary Tree After Subtree Removal Queries",
+      "slug": "height-of-binary-tree-after-subtree-removal-queries",
+      "problemName": "2458-height-of-binary-tree-after-subtree-removal-queries",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries/",
+      "folderPath": "2458-height-of-binary-tree-after-subtree-removal-queries/",
+      "readmePath": "2458-height-of-binary-tree-after-subtree-removal-queries/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2458-height-of-binary-tree-after-subtree-removal-queries.py",
+          "path": "2458-height-of-binary-tree-after-subtree-removal-queries/2458-height-of-binary-tree-after-subtree-removal-queries.py",
+          "sha": "d1bc819047382ebc27bc472c051973fcdeeeb095",
+          "lastSyncedAt": "2026-12-31T06:01:55.633Z"
         }
       ]
     }
