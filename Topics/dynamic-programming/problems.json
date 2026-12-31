@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dynamic-programming",
+    "name": "Dynamic Programming",
+    "tagId": "13"
+  },
+  "updatedAt": "2026-12-31T05:59:50.375Z",
+  "problems": [
+    {
+      "frontendId": "918",
+      "title": "Maximum Sum Circular Subarray",
+      "slug": "maximum-sum-circular-subarray",
+      "problemName": "0918-maximum-sum-circular-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-sum-circular-subarray/",
+      "folderPath": "0918-maximum-sum-circular-subarray/",
+      "readmePath": "0918-maximum-sum-circular-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0918-maximum-sum-circular-subarray.cpp",
+          "path": "0918-maximum-sum-circular-subarray/0918-maximum-sum-circular-subarray.cpp",
+          "sha": "e5cd4a7bd3efaedf1e12ac006a389e1a0573e109",
+          "lastSyncedAt": "2026-12-31T05:59:50.375Z"
+        }
+      ]
+    }
+  ]
+}
