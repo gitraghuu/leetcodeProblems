@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-31T06:01:55.633Z",
+  "updatedAt": "2026-12-31T06:02:36.899Z",
   "problems": [
     {
       "frontendId": "104",
@@ -64,6 +64,26 @@
           "path": "0226-invert-binary-tree/0226-invert-binary-tree.java",
           "sha": "1df0c50b6b0851a7c8272d18956051e112889c0c",
           "lastSyncedAt": "2026-12-31T05:59:03.408Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "230",
+      "title": "Kth Smallest Element in a BST",
+      "slug": "kth-smallest-element-in-a-bst",
+      "problemName": "0230-kth-smallest-element-in-a-bst",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+      "folderPath": "0230-kth-smallest-element-in-a-bst/",
+      "readmePath": "0230-kth-smallest-element-in-a-bst/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0230-kth-smallest-element-in-a-bst.java",
+          "path": "0230-kth-smallest-element-in-a-bst/0230-kth-smallest-element-in-a-bst.java",
+          "sha": "01c682432ba6d2c62169a1d3ae8b2f7c108c8c98",
+          "lastSyncedAt": "2026-12-31T06:02:36.899Z"
         }
       ]
     },
