@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T06:04:59.089Z",
+  "updatedAt": "2026-12-31T06:05:06.497Z",
   "problems": [
     {
       "frontendId": "11",
@@ -444,6 +444,26 @@
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.cpp",
           "sha": "7dba11676f3d87d44b9dd01e1b7d11e44b729cbf",
           "lastSyncedAt": "2026-12-31T06:01:02.977Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "622",
+      "title": "Design Circular Queue",
+      "slug": "design-circular-queue",
+      "problemName": "0622-design-circular-queue",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-circular-queue/",
+      "folderPath": "0622-design-circular-queue/",
+      "readmePath": "0622-design-circular-queue/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0622-design-circular-queue.java",
+          "path": "0622-design-circular-queue/0622-design-circular-queue.java",
+          "sha": "364ad2a0f5fce7cd4ae6583d667884743529ce72",
+          "lastSyncedAt": "2026-12-31T06:05:06.497Z"
         }
       ]
     },
