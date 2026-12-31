@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-31T06:06:26.347Z",
+  "updatedAt": "2026-12-31T06:07:59.846Z",
   "problems": [
     {
       "frontendId": "70",
@@ -64,6 +64,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "e521f8054560381f5285f3692dfea4228ec53ae3",
           "lastSyncedAt": "2026-12-31T05:58:00.242Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "problemName": "0509-fibonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+      "folderPath": "0509-fibonacci-number/",
+      "readmePath": "0509-fibonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0509-fibonacci-number.cpp",
+          "path": "0509-fibonacci-number/0509-fibonacci-number.cpp",
+          "sha": "572d9e5054fe4ff6e17fbebdc83baea608349ed7",
+          "lastSyncedAt": "2026-12-31T06:07:59.846Z"
         }
       ]
     },
