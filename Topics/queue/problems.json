@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-31T06:05:46.219Z",
+  "updatedAt": "2026-12-31T06:05:55.708Z",
   "problems": [
     {
       "frontendId": "387",
@@ -64,6 +64,26 @@
           "path": "0918-maximum-sum-circular-subarray/0918-maximum-sum-circular-subarray.cpp",
           "sha": "e5cd4a7bd3efaedf1e12ac006a389e1a0573e109",
           "lastSyncedAt": "2026-12-31T05:59:50.375Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1700",
+      "title": "Number of Students Unable to Eat Lunch",
+      "slug": "number-of-students-unable-to-eat-lunch",
+      "problemName": "1700-number-of-students-unable-to-eat-lunch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/",
+      "folderPath": "1700-number-of-students-unable-to-eat-lunch/",
+      "readmePath": "1700-number-of-students-unable-to-eat-lunch/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1700-number-of-students-unable-to-eat-lunch.java",
+          "path": "1700-number-of-students-unable-to-eat-lunch/1700-number-of-students-unable-to-eat-lunch.java",
+          "sha": "c4d268e8b25f465f55fedc4364a37a447dc96d79",
+          "lastSyncedAt": "2026-12-31T06:05:55.708Z"
         }
       ]
     },
