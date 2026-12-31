@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T05:56:19.949Z",
+  "updatedAt": "2026-12-31T05:57:09.602Z",
   "problems": [
     {
       "frontendId": "14",
@@ -24,6 +24,26 @@
           "path": "0014-longest-common-prefix/0014-longest-common-prefix.java",
           "sha": "1e3c25a07609fc812287938ef3f88ca3078bbe05",
           "lastSyncedAt": "2026-12-31T05:55:32.142Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "493",
+      "title": "Reverse Pairs",
+      "slug": "reverse-pairs",
+      "problemName": "0493-reverse-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-pairs/",
+      "folderPath": "0493-reverse-pairs/",
+      "readmePath": "0493-reverse-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0493-reverse-pairs.java",
+          "path": "0493-reverse-pairs/0493-reverse-pairs.java",
+          "sha": "8c9da42b39af617778864e7129e8e9eaf0dc7767",
+          "lastSyncedAt": "2026-12-31T05:57:09.602Z"
         }
       ]
     },
