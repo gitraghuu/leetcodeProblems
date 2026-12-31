@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-31T05:56:19.949Z",
+  "updatedAt": "2026-12-31T05:56:28.916Z",
   "problems": [
+    {
+      "frontendId": "394",
+      "title": "Decode String",
+      "slug": "decode-string",
+      "problemName": "0394-decode-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-string/",
+      "folderPath": "0394-decode-string/",
+      "readmePath": "0394-decode-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0394-decode-string.cpp",
+          "path": "0394-decode-string/0394-decode-string.cpp",
+          "sha": "688617a82203c0da4c85223a5a0693639276011b",
+          "lastSyncedAt": "2026-12-31T05:56:28.916Z"
+        }
+      ]
+    },
     {
       "frontendId": "739",
       "title": "Daily Temperatures",
