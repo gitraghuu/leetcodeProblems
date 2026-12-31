@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-31T06:06:18.338Z",
+  "updatedAt": "2026-12-31T06:06:26.347Z",
   "problems": [
     {
       "frontendId": "71",
@@ -24,6 +24,26 @@
           "path": "0071-simplify-path/0071-simplify-path.java",
           "sha": "387a6e72adb3f54a78c464096de14a9f6585605e",
           "lastSyncedAt": "2026-12-31T06:06:18.338Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "150",
+      "title": "Evaluate Reverse Polish Notation",
+      "slug": "evaluate-reverse-polish-notation",
+      "problemName": "0150-evaluate-reverse-polish-notation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+      "folderPath": "0150-evaluate-reverse-polish-notation/",
+      "readmePath": "0150-evaluate-reverse-polish-notation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0150-evaluate-reverse-polish-notation.java",
+          "path": "0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
+          "sha": "645b01a5f1fc140b53142cabbf86027061b4b6a5",
+          "lastSyncedAt": "2026-12-31T06:06:26.347Z"
         }
       ]
     },
