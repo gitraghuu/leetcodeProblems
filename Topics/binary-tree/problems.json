@@ -5,8 +5,28 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-31T05:59:03.408Z",
+  "updatedAt": "2026-12-31T05:59:23.288Z",
   "problems": [
+    {
+      "frontendId": "110",
+      "title": "Balanced Binary Tree",
+      "slug": "balanced-binary-tree",
+      "problemName": "0110-balanced-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/balanced-binary-tree/",
+      "folderPath": "0110-balanced-binary-tree/",
+      "readmePath": "0110-balanced-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0110-balanced-binary-tree.cpp",
+          "path": "0110-balanced-binary-tree/0110-balanced-binary-tree.cpp",
+          "sha": "06b863e6d0d18d41a65e3cc681b028d2bcfe82d9",
+          "lastSyncedAt": "2026-12-31T05:59:23.288Z"
+        }
+      ]
+    },
     {
       "frontendId": "226",
       "title": "Invert Binary Tree",
