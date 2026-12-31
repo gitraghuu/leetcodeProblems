@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-31T06:05:21.414Z",
+  "updatedAt": "2026-12-31T06:05:46.219Z",
   "problems": [
+    {
+      "frontendId": "2073",
+      "title": "Time Needed to Buy Tickets",
+      "slug": "time-needed-to-buy-tickets",
+      "problemName": "2073-time-needed-to-buy-tickets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
+      "folderPath": "2073-time-needed-to-buy-tickets/",
+      "readmePath": "2073-time-needed-to-buy-tickets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2073-time-needed-to-buy-tickets.java",
+          "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java",
+          "sha": "5eadd2abc9f66f0269a642334fcaa65bd280147d",
+          "lastSyncedAt": "2026-12-31T06:05:46.219Z"
+        }
+      ]
+    },
     {
       "frontendId": "2582",
       "title": "Pass the Pillow",
