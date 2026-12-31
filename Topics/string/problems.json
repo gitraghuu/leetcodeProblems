@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-31T05:57:36.655Z",
+  "updatedAt": "2026-12-31T05:57:48.913Z",
   "problems": [
     {
       "frontendId": "14",
@@ -24,6 +24,26 @@
           "path": "0014-longest-common-prefix/0014-longest-common-prefix.java",
           "sha": "1e3c25a07609fc812287938ef3f88ca3078bbe05",
           "lastSyncedAt": "2026-12-31T05:55:32.142Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "179",
+      "title": "Largest Number",
+      "slug": "largest-number",
+      "problemName": "0179-largest-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-number/",
+      "folderPath": "0179-largest-number/",
+      "readmePath": "0179-largest-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0179-largest-number.cpp",
+          "path": "0179-largest-number/0179-largest-number.cpp",
+          "sha": "c241d2d58c600d0c51c2b33d420f56cf5cac6093",
+          "lastSyncedAt": "2026-12-31T05:57:48.913Z"
         }
       ]
     },
