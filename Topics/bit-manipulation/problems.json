@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bit-manipulation",
+    "name": "Bit Manipulation",
+    "tagId": "19"
+  },
+  "updatedAt": "2026-12-31T06:02:10.276Z",
+  "problems": [
+    {
+      "frontendId": "401",
+      "title": "Binary Watch",
+      "slug": "binary-watch",
+      "problemName": "0401-binary-watch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-watch/",
+      "folderPath": "0401-binary-watch/",
+      "readmePath": "0401-binary-watch/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0401-binary-watch.java",
+          "path": "0401-binary-watch/0401-binary-watch.java",
+          "sha": "935f13e129487b9e9e4c1d7ce7ed524709f03540",
+          "lastSyncedAt": "2026-12-31T06:02:10.276Z"
+        }
+      ]
+    }
+  ]
+}
