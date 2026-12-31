@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-31T06:00:34.597Z",
+  "updatedAt": "2026-12-31T06:00:52.857Z",
   "problems": [
     {
       "frontendId": "209",
@@ -24,6 +24,26 @@
           "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.cpp",
           "sha": "08a136c2944e90f3e0a3859817067bca25eeae20",
           "lastSyncedAt": "2026-12-31T06:00:34.597Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "525",
+      "title": "Contiguous Array",
+      "slug": "contiguous-array",
+      "problemName": "0525-contiguous-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/contiguous-array/",
+      "folderPath": "0525-contiguous-array/",
+      "readmePath": "0525-contiguous-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0525-contiguous-array.java",
+          "path": "0525-contiguous-array/0525-contiguous-array.java",
+          "sha": "254aa5983c73a6dbb45e483512292dfd90284ad8",
+          "lastSyncedAt": "2026-12-31T06:00:52.857Z"
         }
       ]
     },
