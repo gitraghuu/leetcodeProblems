@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-31T05:58:47.887Z",
+  "updatedAt": "2026-12-31T06:00:21.501Z",
   "problems": [
     {
       "frontendId": "33",
@@ -44,6 +44,26 @@
           "path": "0493-reverse-pairs/0493-reverse-pairs.java",
           "sha": "8c9da42b39af617778864e7129e8e9eaf0dc7767",
           "lastSyncedAt": "2026-12-31T05:57:09.602Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1004",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "problemName": "1004-max-consecutive-ones-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+      "folderPath": "1004-max-consecutive-ones-iii/",
+      "readmePath": "1004-max-consecutive-ones-iii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1004-max-consecutive-ones-iii.cpp",
+          "path": "1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.cpp",
+          "sha": "f73fdb07e01be054399920386647ac2fe521381f",
+          "lastSyncedAt": "2026-12-31T06:00:21.501Z"
         }
       ]
     },
