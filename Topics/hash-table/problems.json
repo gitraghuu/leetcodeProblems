@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-31T06:01:27.275Z",
+  "updatedAt": "2026-12-31T06:01:34.360Z",
   "problems": [
     {
       "frontendId": "41",
@@ -64,6 +64,26 @@
           "path": "0205-isomorphic-strings/0205-isomorphic-strings.cpp",
           "sha": "ff4fe1e8a5c412b6f3067fed5d36d6d23cbc0deb",
           "lastSyncedAt": "2026-12-31T05:55:21.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "442",
+      "title": "Find All Duplicates in an Array",
+      "slug": "find-all-duplicates-in-an-array",
+      "problemName": "0442-find-all-duplicates-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+      "folderPath": "0442-find-all-duplicates-in-an-array/",
+      "readmePath": "0442-find-all-duplicates-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0442-find-all-duplicates-in-an-array.cpp",
+          "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.cpp",
+          "sha": "dbaee8b2bae48f3204d53e41106925c675e12358",
+          "lastSyncedAt": "2026-12-31T06:01:34.360Z"
         }
       ]
     },
