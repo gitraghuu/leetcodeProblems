@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-31T05:57:48.913Z",
+  "updatedAt": "2026-12-31T06:00:45.340Z",
   "problems": [
     {
       "frontendId": "14",
@@ -84,6 +84,26 @@
           "path": "0394-decode-string/0394-decode-string.cpp",
           "sha": "688617a82203c0da4c85223a5a0693639276011b",
           "lastSyncedAt": "2026-12-31T05:56:28.916Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1456",
+      "title": "Maximum Number of Vowels in a Substring of Given Length",
+      "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+      "problemName": "1456-maximum-number-of-vowels-in-a-substring-of-given-length",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/",
+      "folderPath": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/",
+      "readmePath": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1456-maximum-number-of-vowels-in-a-substring-of-given-length.cpp",
+          "path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.cpp",
+          "sha": "ba459779f186ff4ac961560ac96b130b97e15500",
+          "lastSyncedAt": "2026-12-31T06:00:45.340Z"
         }
       ]
     },
