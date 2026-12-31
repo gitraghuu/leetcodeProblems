@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-31T06:05:55.708Z",
+  "updatedAt": "2026-12-31T06:06:06.858Z",
   "problems": [
     {
       "frontendId": "387",
@@ -64,6 +64,26 @@
           "path": "0918-maximum-sum-circular-subarray/0918-maximum-sum-circular-subarray.cpp",
           "sha": "e5cd4a7bd3efaedf1e12ac006a389e1a0573e109",
           "lastSyncedAt": "2026-12-31T05:59:50.375Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "933",
+      "title": "Number of Recent Calls",
+      "slug": "number-of-recent-calls",
+      "problemName": "0933-number-of-recent-calls",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-recent-calls/",
+      "folderPath": "0933-number-of-recent-calls/",
+      "readmePath": "0933-number-of-recent-calls/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0933-number-of-recent-calls.java",
+          "path": "0933-number-of-recent-calls/0933-number-of-recent-calls.java",
+          "sha": "f3006462aaf6ec3617691a7e86a65718c3a8dd1e",
+          "lastSyncedAt": "2026-12-31T06:06:06.858Z"
         }
       ]
     },
