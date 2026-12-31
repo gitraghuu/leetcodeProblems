@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-31T06:04:51.401Z",
+  "updatedAt": "2026-12-31T06:08:22.150Z",
   "problems": [
     {
       "frontendId": "33",
@@ -144,6 +144,26 @@
           "path": "0704-binary-search/0704-binary-search.java",
           "sha": "9ba355c78163245a2d16d89c663097d6379b33cd",
           "lastSyncedAt": "2026-12-31T06:03:57.685Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "713",
+      "title": "Subarray Product Less Than K",
+      "slug": "subarray-product-less-than-k",
+      "problemName": "0713-subarray-product-less-than-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-product-less-than-k/",
+      "folderPath": "0713-subarray-product-less-than-k/",
+      "readmePath": "0713-subarray-product-less-than-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0713-subarray-product-less-than-k.cpp",
+          "path": "0713-subarray-product-less-than-k/0713-subarray-product-less-than-k.cpp",
+          "sha": "d6f576984d23f3adbe3f430dffa513bddf80bd3d",
+          "lastSyncedAt": "2026-12-31T06:08:22.150Z"
         }
       ]
     },
