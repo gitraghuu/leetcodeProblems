@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-31T06:02:36.899Z",
+  "updatedAt": "2026-12-31T06:02:49.878Z",
   "problems": [
     {
       "frontendId": "104",
@@ -44,6 +44,26 @@
           "path": "0110-balanced-binary-tree/0110-balanced-binary-tree.cpp",
           "sha": "06b863e6d0d18d41a65e3cc681b028d2bcfe82d9",
           "lastSyncedAt": "2026-12-31T05:59:23.288Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "124",
+      "title": "Binary Tree Maximum Path Sum",
+      "slug": "binary-tree-maximum-path-sum",
+      "problemName": "0124-binary-tree-maximum-path-sum",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+      "folderPath": "0124-binary-tree-maximum-path-sum/",
+      "readmePath": "0124-binary-tree-maximum-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0124-binary-tree-maximum-path-sum.java",
+          "path": "0124-binary-tree-maximum-path-sum/0124-binary-tree-maximum-path-sum.java",
+          "sha": "13a72e509a016471a015c95b757ff61970b50e49",
+          "lastSyncedAt": "2026-12-31T06:02:49.878Z"
         }
       ]
     },
