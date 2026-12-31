@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-31T05:56:07.658Z",
+  "updatedAt": "2026-12-31T05:56:19.949Z",
   "problems": [
     {
       "frontendId": "739",
@@ -24,6 +24,26 @@
           "path": "0739-daily-temperatures/0739-daily-temperatures.java",
           "sha": "ebe4e5de5f3595edb7354492269af048a2713e99",
           "lastSyncedAt": "2026-12-31T05:56:07.658Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1475",
+      "title": "Final Prices With a Special Discount in a Shop",
+      "slug": "final-prices-with-a-special-discount-in-a-shop",
+      "problemName": "1475-final-prices-with-a-special-discount-in-a-shop",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/",
+      "folderPath": "1475-final-prices-with-a-special-discount-in-a-shop/",
+      "readmePath": "1475-final-prices-with-a-special-discount-in-a-shop/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1475-final-prices-with-a-special-discount-in-a-shop.cpp",
+          "path": "1475-final-prices-with-a-special-discount-in-a-shop/1475-final-prices-with-a-special-discount-in-a-shop.cpp",
+          "sha": "3abd51d3cced5514be6104544d135e29ba6645fe",
+          "lastSyncedAt": "2026-12-31T05:56:19.949Z"
         }
       ]
     }
