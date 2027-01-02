@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 74 | 35 | 33 | 6 |
+| 75 | 35 | 34 | 6 |
 
 ## Activity
 
@@ -28,28 +28,28 @@
 | 2026-12-28 | 2 |
 | 2026-12-29 | 2 |
 | 2026-12-31 | 7 |
-| 2027-01-02 | 1 |
+| 2027-01-02 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 43 | 58% |
+| Array | 44 | 59% |
 | String | 15 | 20% |
 | Hash Table | 14 | 19% |
 | Stack | 14 | 19% |
-| Binary Search | 10 | 14% |
+| Binary Search | 10 | 13% |
 | Sliding Window | 9 | 12% |
 | Binary Tree | 8 | 11% |
 | Queue | 8 | 11% |
 | Tree | 8 | 11% |
-| Depth-First Search | 7 | 9% |
+| Two Pointers | 8 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 43 |
+| [Array](Topics/array/) | 44 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 10 |
@@ -87,7 +87,7 @@
 | [Recursion](Topics/recursion/) | 4 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 4 |
+| [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 9 |
 | [Sorting](Topics/sorting/) | 6 |
 | [Stack](Topics/stack/) | 14 |
@@ -96,6 +96,6 @@
 | [Treap](Topics/treap/) | 1 |
 | [Tree](Topics/tree/) | 8 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 7 |
+| [Two Pointers](Topics/two-pointers/) | 8 |
 | [Union-Find](Topics/union-find/) | 2 |
 <!---LeetHub Summary End-->
