@@ -45,108 +45,24 @@ merging them into one sorted linked list:
 </ul>
 
 <!-- explanation:start -->
-## Java Implementation
+## Approach (C++ and Java)
+Read every value from all `k` lists into one array, sort it, then build a new linked list.
 
-### Approach
-The code collects every integer from every linked list into a single `ArrayList<Integer>`. It then sorts that list with `Collections.sort`. Finally, it walks through the sorted list, creating a new `ListNode` for each value and linking them together with a dummy head and a tail pointer. It returns `dummy.next`, which is the head of the merged sorted list (or `null` if there were no values).
+## Dry Run
+`lists = [[1,4,5],[1,3,4],[2,6]]`
 
-### Dry Run
-Input: `lists = [[1,4,5],[1,3,4],[2,6]]`
+1. Collect: `[1,4,5,1,3,4,2,6]`
+2. Sort: `[1,1,2,3,4,4,5,6]`
+3. Build: `1→1→2→3→4→4→5→6`
 
-1. `lst` starts empty: `[]`
-2. List 0: `1 -> 4 -> 5`  
-   Add `1`, `4`, `5` → `lst = [1, 4, 5]`
-3. List 1: `1 -> 3 -> 4`  
-   Add `1`, `3`, `4` → `lst = [1, 4, 5, 1, 3, 4]`
-4. List 2: `2 -> 6`  
-   Add `2`, `6` → `lst = [1, 4, 5, 1, 3, 4, 2, 6]`
-5. `Collections.sort(lst)` → `lst = [1, 1, 2, 3, 4, 4, 5, 6]`
-6. `dummy = new ListNode(0)`, `tail = dummy`
-7. Iterate over sorted values and append new nodes:
-   - `1`: `dummy -> 1`, tail moves to first `1`
-   - `1`: `... -> 1 -> 1`
-   - `2`: `... -> 1 -> 1 -> 2`
-   - `3`: `... -> 2 -> 3`
-   - `4`: `... -> 3 -> 4`
-   - `4`: `... -> 4 -> 4`
-   - `5`: `... -> 4 -> 5`
-   - `6`: `... -> 5 -> 6`
-8. Return `dummy.next` → `1 -> 1 -> 2 -> 3 -> 4 -> 4 -> 5 -> 6`
+## Complexity
+- Time: `O(k + n log n)`, where `n` is the total number of nodes
+- Space: `O(n)` for the array and the new nodes
 
-### Time Complexity
-Let `n` be the total number of nodes across all lists.
-- Traversing all lists and copying values: `O(n)`
-- Sorting the collected values: `O(n log n)`
-- Building the new linked list: `O(n)`
+## Note
+This ignores that each list is already sorted. A min-heap of list heads takes `O(n log k)`.
 
-Total: **`O(k + n log n)`**, where `k` is the number of lists
-
-### Space Complexity
-- `ArrayList<Integer> lst`: **`O(n)`**
-- New output linked list nodes: **`O(n)`**
-- Pointers (`dummy`, `tail`, `temp`): **`O(1)`**
-
-Total auxiliary space (excluding output): **`O(n)`**  
-Total space including output: **`O(n)`**
-
-### Issues
-- **Inefficiency:** The code ignores the fact that each input list is already sorted. It flattens everything and sorts from scratch (`O(n log n)`) instead of merging sorted inputs (e.g., `O(n log k)`).
-- **Extra allocation:** It allocates brand-new `ListNode` objects for every value rather than reusing existing nodes. This is not a bug, but it uses more memory than necessary.
-- No functional bug for the given constraints; empty `lists` or lists containing empty linked lists correctly return `null`.
-
----
-
-## C++ Implementation
-
-### Approach
-The code collects every integer from every linked list into a single `vector<int>`. It then sorts that vector with `std::sort`. Finally, it walks through the sorted vector, creating a new `ListNode` for each value and linking them together with a dummy head and a tail pointer. It returns `dummy->next`, which is the head of the merged sorted list (or `nullptr` if there were no values).
-
-### Dry Run
-Input: `lists = [[1,4,5],[1,3,4],[2,6]]`
-
-1. `arr` starts empty: `[]`
-2. List 0: `1 -> 4 -> 5`  
-   Push `1`, `4`, `5` → `arr = [1, 4, 5]`
-3. List 1: `1 -> 3 -> 4`  
-   Push `1`, `3`, `4` → `arr = [1, 4, 5, 1, 3, 4]`
-4. List 2: `2 -> 6`  
-   Push `2`, `6` → `arr = [1, 4, 5, 1, 3, 4, 2, 6]`
-5. `sort(arr.begin(), arr.end())` → `arr = [1, 1, 2, 3, 4, 4, 5, 6]`
-6. `dummy = new ListNode(0)`, `tail = dummy`
-7. Iterate over sorted values and append new nodes:
-   - `1`: `dummy -> 1`, tail moves to first `1`
-   - `1`: `... -> 1 -> 1`
-   - `2`: `... -> 1 -> 1 -> 2`
-   - `3`: `... -> 2 -> 3`
-   - `4`: `... -> 3 -> 4`
-   - `4`: `... -> 4 -> 4`
-   - `5`: `... -> 4 -> 5`
-   - `6`: `... -> 5 -> 6`
-8. Return `dummy->next` → `1 -> 1 -> 2 -> 3 -> 4 -> 4 -> 5 -> 6`
-
-### Time Complexity
-Let `n` be the total number of nodes across all lists.
-- Traversing all lists and copying values: `O(n)`
-- Sorting the collected values: `O(n log n)`
-- Building the new linked list: `O(n)`
-
-Total: **`O(k + n log n)`**, where `k` is the number of lists
-
-### Space Complexity
-- `vector<int> arr`: **`O(n)`**
-- New output linked list nodes: **`O(n)`**
-- Pointers (`dummy`, `tail`, `temp`): **`O(1)`**
-
-Total auxiliary space (excluding output): **`O(n)`**  
-Total space including output: **`O(n)`**
-
-### Issues
-- **Inefficiency:** The code ignores the fact that each input list is already sorted. It flattens everything and sorts from scratch (`O(n log n)`) instead of merging sorted inputs (e.g., `O(n log k)`).
-- **Extra allocation:** It allocates brand-new `ListNode` objects for every value rather than reusing existing nodes. This is not a bug, but it uses more memory than necessary.
-- No functional bug for the given constraints; empty `lists` or lists containing empty linked lists correctly return `nullptr`.
-
-## Algorithm Flowchart
-
+## Flowchart
 ```mermaid
 flowchart TD
 A["Start with empty container"] --> B{"More lists?"}
