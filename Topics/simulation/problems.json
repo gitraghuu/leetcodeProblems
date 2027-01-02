@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-31T06:07:15.197Z",
+  "updatedAt": "2027-01-02T10:13:07.486Z",
   "problems": [
     {
       "frontendId": "682",
@@ -64,6 +64,26 @@
           "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java",
           "sha": "5eadd2abc9f66f0269a642334fcaa65bd280147d",
           "lastSyncedAt": "2026-12-31T06:05:46.219Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "Medium/2149-rearrange-array-elements-by-sign/",
+      "readmePath": "Medium/2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2149-rearrange-array-elements-by-sign.java",
+          "path": "Medium/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.java",
+          "sha": "e01593c9d8b5f4973d770878b7a07e45e231af6d",
+          "lastSyncedAt": "2027-01-02T10:13:07.486Z"
         }
       ]
     },
