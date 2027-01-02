@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-31T06:07:59.846Z",
+  "updatedAt": "2027-01-02T10:00:03.273Z",
   "problems": [
     {
       "frontendId": "70",
@@ -44,6 +44,26 @@
           "path": "0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
           "sha": "645b01a5f1fc140b53142cabbf86027061b4b6a5",
           "lastSyncedAt": "2026-12-31T06:06:26.347Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "Medium/0189-rotate-array/",
+      "readmePath": "Medium/0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0189-rotate-array.java",
+          "path": "Medium/0189-rotate-array/0189-rotate-array.java",
+          "sha": "944a0971046128baea0679e0775bcf3462b1e743",
+          "lastSyncedAt": "2027-01-02T10:00:03.273Z"
         }
       ]
     },
