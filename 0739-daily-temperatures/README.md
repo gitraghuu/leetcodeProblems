@@ -64,23 +64,18 @@ Overall space usage is **O(n)**.
 * The code correctly handles all edge cases (monotonic decreasing, strictly increasing, single element).  
 * No off‑by‑one errors: `res[st.top()] = i - st.top();` uses the correct indices.  
 * The stack is emptied only for indices whose warmer day has been found, so no index is written twice.  
-* The implementation uses the standard stack container; in Java `Stack` is thread‑safe but still provides O(1) amortized push/pop, so it is acceptable for this problem.  
+* A standard stack gives amortized O(1) push and pop. In Java, `ArrayDeque` is preferred over `Stack`.
 * No measurable inefficiency beyond the intended O(n) algorithm.
 
----
-
-## Flowchart
+## Algorithm Flowchart
 ```mermaid
 flowchart TD
-    "Initialize result array" --> "Create empty stack"
-    "Create empty stack" --> "Iterate i from 0 to n-1"
-    "Iterate i..." --> "While stack not empty AND temperatures[stack.top()] < temperatures[i]"
-    "While..." --> "Set res[stack.top()] = i - stack.top()"
-    "Set res..." --> "Pop stack"
-    "Pop stack" --> "End while"
-    "End while" --> "Push i onto stack"
-    "Push i..." --> "Next iteration"
-    "Next iteration" --> "Return result array"
+A["Set result to zeros, stack empty, i = 0"] --> B{"i < n?"}
+B -- No --> Z["Return result"]
+B -- Yes --> C{"Stack not empty and top day is colder than day i?"}
+C -- Yes --> D["result at top = i - top, then pop"]
+D --> C
+C -- No --> E["Push i, then i = i + 1"]
+E --> B
 ```
-Each node label is enclosed in double quotes as required.
 <!-- explanation:end -->
