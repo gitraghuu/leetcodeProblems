@@ -41,10 +41,11 @@ For items 3 and 4 you will not receive any discount at all.
 </ul>
 
 <!-- explanation:start -->
-## ApproachThe algorithm uses a **Monotonic Stack** (specifically, a monotonically increasing stack with respect to values, storing indices) to find the "next smaller or equal element" to the right for each item.
+## Approach
+The algorithm uses a **Monotonic Stack** (specifically, a monotonically increasing stack with respect to values, storing indices) to find the "next smaller or equal element" to the right for each item.
 
 1.  **Iterate** through the `prices` array from left to right (index `i`).
-2.  **Maintain a stack** (`arr` in C++, `st` in Java) storing indices of items that have not yet found their discount.
+2.  **Maintain a stack** storing indices of items that have not yet found their discount.
 3.  For the current price `prices[i]`:
     *   While the stack is not empty **AND** the price at the index on top of the stack (`prices[stack.top()]`) is **greater than or equal to** the current price `prices[i]`:
         *   The current item `i` is the first valid discount for the item at the top of the stack.
@@ -85,7 +86,7 @@ For items 3 and 4 you will not receive any discount at all.
 *   Total operations $\approx 2N \in O(N)$.
 
 ### Space Complexity: **O(N)**
-*   In the worst case (strictly decreasing prices, e.g., `[5, 4, 3, 2, 1]`), no pops occur until the end (or never if strictly increasing).
+*   In the worst case (strictly increasing prices, e.g., `[1, 2, 3, 4, 5]`), nothing is popped.
 *   The stack stores up to `N` indices.
 *   The output modifies the input array in-place (allowed by signature), so no extra output array allocation.
 
@@ -94,60 +95,24 @@ For items 3 and 4 you will not receive any discount at all.
 ## Bugs & Inefficiencies
 
 ### 1. Input Mutation (Side Effect)
-**Code:** `prices[arr.back()] -= prices[i];` (C++) / `prices[st.pop()] -= prices[i];` (Java)
+**Code:** `prices[top] -= prices[i]`
 **Observation:** The function modifies the input `prices` array in-place and returns it.
-**Correctness:** The problem statement says "Return an integer array `answer`...". It does not explicitly forbid mutating the input. On LeetCode, this is accepted standard practice for this specific problem signature (`vector<int>&` / `int[]`). **Not a functional bug**, but a side effect the caller might not expect.
+**Correctness:** The problem statement says "Return an integer array `answer`...". It does not explicitly forbid mutating the input. On LeetCode, this is accepted standard practice for this specific problem signature . **Not a functional bug**, but a side effect the caller might not expect.
 
-### 2. C++: Signed/Unsigned Comparison Warning
-**Code:** `for(int i = 0; i < prices.size(); i++)`
-**Issue:** `prices.size()` returns `size_t` (unsigned). `i` is `int` (signed).
-**Risk:** On very large inputs (near `INT_MAX`), comparison logic can behave unexpectedly due to implicit conversion of `i` to unsigned. Constraints say `length <= 500`, so **no practical bug here**, but static analyzers flag it.
-**Fix:** Use `size_t i` or `int n = prices.size(); i < n`.
-
-### 3. C++: `vector<int>` used as Stack
-**Code:** `vector<int> arr; ... arr.back() ... arr.pop_back() ... arr.push_back(i)`
-**Observation:** `std::vector` works perfectly as a stack (LIFO) with `back()`, `pop_back()`, `push_back()`. It avoids the overhead of `std::stack` adapter and allows iteration/inspection if needed. **This is efficient and idiomatic C++.**
-
-### 4. Java: `Stack<Integer>` vs `ArrayDeque`
-**Code:** `Stack<Integer> st = new Stack<>();`
-**Observation:** `java.util.Stack` is a legacy class, synchronized (thread-safe), which adds slight overhead. `ArrayDeque` is preferred for non-threaded stack usage in modern Java.
-**Impact:** Negligible for `N <= 500`. **Not a functional bug.**
-
-### 5. Logic Correctness: `>=` Condition
-**Code:** `prices[arr.back()] >= prices[i]`
+### 2. Logic Correctness: `>=` Condition
+**Code:** `prices[top] >= prices[i]`
 **Spec:** "discount equivalent to `prices[j]` where `j` is the minimum index such that `j > i` and `prices[j] <= prices[i]`".
 **Match:** The condition `prices[top] >= prices[i]` (equivalent to `prices[i] <= prices[top]`) correctly identifies the first `j` (current `i`) to the right where price is `<=`. Because we iterate left-to-right, the first time this condition is met for a specific stack element is the minimum `j`. **Logic is correct.**
 
----
-
-## Mermaid Flowchart
-
+## Algorithm Flowchart
 ```mermaid
 flowchart TD
-    Start("Start: finalPrices(prices)")
-    InitStack("Initialize Empty Stack 'st'")
-    LoopStart("For i = 0 to prices.length - 1")
-    CheckStackEmpty("{Is Stack Empty?}")
-    CheckCondition("{prices[st.peek()] >= prices[i]?}")
-    ApplyDiscount("prices[st.pop()] -= prices[i]")
-    PushCurrent("st.push(i)")
-    NextIter("Increment i")
-    CheckEnd("{i < prices.length?}")
-    ReturnResult("Return prices")
-    End("End")
-
-    Start --> InitStack
-    InitStack --> LoopStart
-    LoopStart --> CheckEnd
-    CheckEnd -- Yes --> CheckStackEmpty
-    CheckEnd -- No --> ReturnResult
-    CheckStackEmpty -- Yes --> PushCurrent
-    CheckStackEmpty -- No --> CheckCondition
-    CheckCondition -- True --> ApplyDiscount
-    ApplyDiscount --> CheckStackEmpty
-    CheckCondition -- False --> PushCurrent
-    PushCurrent --> NextIter
-    NextIter --> LoopStart
-    ReturnResult --> End
+A["Stack empty, i = 0"] --> B{"i < n?"}
+B -- No --> Z["Return prices"]
+B -- Yes --> C{"Stack not empty and price at top >= price at i?"}
+C -- Yes --> D["Subtract price at i from price at top, then pop"]
+D --> C
+C -- No --> E["Push i, then i = i + 1"]
+E --> B
 ```
 <!-- explanation:end -->
