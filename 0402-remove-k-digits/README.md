@@ -35,10 +35,8 @@
 </ul>
 
 <!-- explanation:start -->
-## C++ Solution
-
 ### Approach
-The algorithm uses a greedy strategy with a `deque` (acting as a stack) to build the smallest possible number by removing `k` digits. We iterate through each digit of the input string. For each digit, we remove digits from the back of the deque that are larger than the current digit, as long as we still have removals left (`k > 0`). This ensures the digits in the deque remain in non‑decreasing order from front to back, yielding the smallest possible prefix. After processing all digits, if removals remain (`k > 0`), we remove from the back of the deque (since the remaining digits are in non‑decreasing order, removing from the end gives the smallest number). Finally, we construct the result string from the deque, skipping any leading zeros. If the result is empty, we return `"0"`.
+The algorithm uses a greedy strategy with a `deque` (acting as a stack) to build the smallest possible number by removing `k` digits. We iterate through each digit of the input string. For each digit, we remove digits from the back of the deque that are larger than the current digit, as long as we still have removals left (`k > 0`). While `k > 0`, the digits stay in non‑decreasing order. Once `k` reaches 0, later digits are pushed without this guarantee. After processing all digits, if removals remain (`k > 0`), we remove from the back of the deque (since the remaining digits are in non‑decreasing order, removing from the end gives the smallest number). Finally, we construct the result string from the deque, skipping any leading zeros. If the result is empty, we return `"0"`.
 
 ### Dry Run (num = "1432219", k = 3)
 | Step | ch | Deque (front → back) | k | Action |
@@ -60,45 +58,22 @@ After loop: k = 0, no further removal. Build result → `"1219"`.
 
 ### Bugs / Inefficiencies
 - No bugs; the code correctly handles all constraints.
-- Minor inefficiency: `deque<char>` has slightly more overhead than a `string` or `vector<char>` used as a stack, but asymptotic complexity is unchanged.
+- Minor inefficiency: A deque has slightly more overhead than a string or array used as a stack, but asymptotic complexity is unchanged.
 
-## Java Solution
-
-### Approach
-Identical to the C++ version: a greedy algorithm using an `ArrayDeque<Character>` to maintain a monotonically increasing sequence of digits. The steps are exactly the same.
-
-### Dry Run (num = "1432219", k = 3)
-Same step‑by‑step execution as the C++ dry run, using `ArrayDeque` operations (`peekLast`, `pollLast`, `addLast`).
-
-### Time Complexity
-**O(n)** where n = `num.length()`.
-
-### Space Complexity
-**O(n)** for the deque.
-
-### Bugs / Inefficiencies
-- No bugs. `ArrayDeque<Character>` is efficient; the overhead of `Character` objects is acceptable for the given constraints.
-
-## Mermaid Flowchart
+## Algorithm Flowchart
 ```mermaid
 flowchart TD
-    A["Start"] --> B["Initialize deque, k"]
-    B --> C["For each ch in num"]
-    C --> D{"k>0 and deque not empty and deque.back > ch?"}
-    D -- Yes --> E["deque.pop_back(); k--"]
-    E --> D
-    D -- No --> F["deque.push_back(ch)"]
-    F --> G["Next ch"]
-    G --> C
-    C -- Done --> H["While k>0 and deque not empty"]
-    H --> I{"k>0 and deque not empty?"}
-    I -- Yes --> J["deque.pop_back(); k--"]
-    J --> I
-    I -- No --> K["Build result string from deque, skip leading zeros"]
-    K --> L{"result empty?"}
-    L -- Yes --> M["Return \"0\""]
-    L -- No --> N["Return result"]
-    M --> O["End"]
-    N --> O
+A{"More digits?"} -- Yes --> B{"k > 0, deque not empty, back > ch?"}
+B -- Yes --> C["Pop back, k = k - 1"]
+C --> B
+B -- No --> D["Push ch"]
+D --> A
+A -- No --> E{"k > 0 and deque not empty?"}
+E -- Yes --> F["Pop back, k = k - 1"]
+F --> E
+E -- No --> G["Build string without leading zeros"]
+G --> H{"String empty?"}
+H -- Yes --> I["Return 0"]
+H -- No --> J["Return string"]
 ```
 <!-- explanation:end -->
