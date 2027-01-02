@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2027-01-02T10:10:20.731Z",
+  "updatedAt": "2027-01-02T10:13:07.486Z",
   "problems": [
     {
       "frontendId": "11",
@@ -152,6 +152,26 @@
           "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.cpp",
           "sha": "9a200a44a57fd13602290e9a7e799fae615e92ff",
           "lastSyncedAt": "2026-12-31T05:58:37.812Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "Medium/2149-rearrange-array-elements-by-sign/",
+      "readmePath": "Medium/2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2149-rearrange-array-elements-by-sign.java",
+          "path": "Medium/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.java",
+          "sha": "e01593c9d8b5f4973d770878b7a07e45e231af6d",
+          "lastSyncedAt": "2027-01-02T10:13:07.486Z"
         }
       ]
     }
