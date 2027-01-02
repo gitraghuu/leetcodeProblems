@@ -79,7 +79,7 @@ Let `n` be the total number of nodes across all lists.
 - Sorting the collected values: `O(n log n)`
 - Building the new linked list: `O(n)`
 
-Total: **`O(n log n)`**
+Total: **`O(k + n log n)`**, where `k` is the number of lists
 
 ### Space Complexity
 - `ArrayList<Integer> lst`: **`O(n)`**
@@ -130,7 +130,7 @@ Let `n` be the total number of nodes across all lists.
 - Sorting the collected values: `O(n log n)`
 - Building the new linked list: `O(n)`
 
-Total: **`O(n log n)`**
+Total: **`O(k + n log n)`**, where `k` is the number of lists
 
 ### Space Complexity
 - `vector<int> arr`: **`O(n)`**
@@ -148,25 +148,14 @@ Total space including output: **`O(n)`**
 ## Algorithm Flowchart
 
 ```mermaid
-graph TD
-    A["Start"] --> B["Initialize empty container (ArrayList/vector)"]
-    B --> C["Iterate over each linked list in lists"]
-    C --> D["Traverse current list node by node"]
-    D --> E["Append node value to container"]
-    E --> F["Move to next node"]
-    F --> G{"More nodes in current list?"}
-    G -- yes --> D
-    G -- no --> H{"More lists in array?"}
-    H -- yes --> C
-    H -- no --> I["Sort container in ascending order"]
-    I --> J["Create dummy node and tail pointer"]
-    J --> K["Iterate over sorted container"]
-    K --> L["Create new ListNode with value"]
-    L --> M["Link tail.next to new node"]
-    M --> N["Advance tail to new node"]
-    N --> O{"More values in container?"}
-    O -- yes --> K
-    O -- no --> P["Return dummy.next"]
-    P --> Q["End"]
+flowchart TD
+A["Start with empty container"] --> B{"More lists?"}
+B -- Yes --> C{"Current node is not null?"}
+C -- Yes --> D["Add value, move to next node"]
+D --> C
+C -- No --> B
+B -- No --> E["Sort the values"]
+E --> F["Create a node for each value in order"]
+F --> G["Return dummy.next"]
 ```
 <!-- explanation:end -->
