@@ -53,7 +53,7 @@
 
 <!-- explanation:start -->
 ## Approach
-The solution uses two integer arrays, `idxS` and `idxT`, of size 200 (to cover all ASCII characters). These arrays serve as a mapping table. The algorithm iterates through both strings simultaneously. For each index `i`, it checks if the current character in `s` has been mapped to a different index in `t` than the current character in `t` has been mapped to in `s`. If a mismatch is found, the strings are not isomorphic, and the function returns `false`. If no mismatch is found, the algorithm records the current index (1-based) for both characters, effectively storing the first occurrence of each character.
+The solution uses two integer arrays, `idxS` and `idxT`, of size 200 (to cover all ASCII characters). These arrays serve as a mapping table. The algorithm iterates through both strings simultaneously. For each index `i`, it checks if the current character in `s` has been last seen at a different position than the current character in `t`. If a mismatch is found, the strings are not isomorphic, and the function returns `false`. If no mismatch is found, the algorithm records the current index (1-based) for both characters, overwriting older values, so each entry holds the latest position.
 
 ## Dry Run (Example 1)
 **Input:** `s = "egg"`, `t = "add"`
@@ -83,25 +83,19 @@ The solution uses two integer arrays, `idxS` and `idxT`, of size 200 (to cover a
 **O(1)**. The space used by the `idxS` and `idxT` arrays is constant (size 200) regardless of the input string length.
 
 ## Bug or Inefficiency
-**Inefficiency:**
-The code uses 1-based indexing (`i + 1`) to store the positions of characters. While this logic works to ensure that two characters map to the same index, it is not strictly necessary. A simpler approach would be to use 0-based indexing (`i`) or simply store `1` (a constant) to indicate that a mapping has occurred. The current implementation performs unnecessary integer addition (`i + 1`) during every iteration, which adds a minor constant overhead.
+No bug under the constraints. `i + 1` is required because `0` means "not seen". Storing `i` or a constant `1` gives wrong results. In C++, passing strings by value copies them, so use `const string&`.
 
 ## Algorithm Flowchart
-
 ```mermaid
 flowchart TD
-    A["Start"] --> B["Check if s.length != t.length"]
-    B -- Not Equal --> C["Return false"]
-    B -- Equal --> D["Initialize idxS and idxT arrays to 0"]
-    D --> E["For i from 0 to n-1"]
-    E --> F["Check if idxS[s[i]] != idxT[t[i]]"]
-    F -- Not Equal --> G["Return false"]
-    F -- Equal --> H["Update idxS[s[i]] = i + 1"]
-    H --> I["Update idxT[t[i]] = i + 1"]
-    I --> J["End of loop"]
-    J --> K["Return true"]
-    G --> L["End"]
-    C --> L
-    K --> L
+A{"Lengths equal?"} -- No --> X["Return false"]
+A -- Yes --> B["Set both arrays to 0, i = 0"]
+B --> C{"i < n?"}
+C -- No --> Y["Return true"]
+C -- Yes --> D{"idxS of s char equals idxT of t char?"}
+D -- No --> X
+D -- Yes --> E["Set both entries to i + 1"]
+E --> F["i = i + 1"]
+F --> C
 ```
 <!-- explanation:end -->
