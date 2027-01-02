@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2027-01-02T10:00:03.273Z",
+  "updatedAt": "2027-01-02T10:10:20.731Z",
   "problems": [
     {
       "frontendId": "70",
@@ -57,6 +57,14 @@
       "folderPath": "Medium/0189-rotate-array/",
       "readmePath": "Medium/0189-rotate-array/README.md",
       "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0189-rotate-array.cpp",
+          "path": "Medium/0189-rotate-array/0189-rotate-array.cpp",
+          "sha": "6032df6d5ac3c9178774e2697b0812787fea3b98",
+          "lastSyncedAt": "2027-01-02T10:10:20.731Z"
+        },
         {
           "language": "Java",
           "extension": ".java",
